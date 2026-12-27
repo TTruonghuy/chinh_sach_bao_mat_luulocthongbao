@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chính sách quyền riêng tư | Privacy Policy — Lưu - Lọc thông báo</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+      --accent-soft: #eff6ff;
+      --badge-text: #1d4ed8;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1220;
+        --card: #111827;
+        --text: #e2e8f0;
+        --muted: #94a3b8;
+        --border: #1e293b;
+        --accent: #60a5fa;
+        --accent-soft: #172554;
+        --badge-text: #93c5fd;
+      }
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 40px 36px;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+    }
+
+    @media (max-width: 600px) {
+      .container { padding: 24px 20px; border-radius: 12px; }
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--badge-text);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-size: 1.9rem;
+      line-height: 1.25;
+      margin: 0 0 8px;
+      letter-spacing: -0.02em;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      gap: 6px;
+      background: var(--bg);
+      padding: 4px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+
+    .lang-switch button {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 6px 14px;
+      border-radius: 7px;
+      cursor: pointer;
+    }
+
+    .lang-switch button.active {
+      background: var(--card);
+      color: var(--text);
+      box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+    }
+
+    .summary-box {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 16px 18px;
+      border-radius: 0 10px 10px 0;
+      margin: 20px 0 28px;
+      font-size: 0.95rem;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      margin: 28px 0 10px;
+      padding-top: 6px;
+      letter-spacing: -0.01em;
+    }
+
+    p { margin: 0 0 12px; color: var(--text); }
+    ul { margin: 0 0 14px; padding-left: 22px; }
+    li { margin-bottom: 6px; }
+
+    code {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 1px 6px;
+      font-size: 0.88em;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .hidden { display: none; }
+
+    footer {
+      margin-top: 36px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="badge">Privacy Policy</span>
+    <h1 id="page-title">Chính sách quyền riêng tư</h1>
+    <div class="meta">
+      <strong>Lưu - Lọc thông báo</strong> &nbsp;•&nbsp;
+      <span id="effective-label">Cập nhật lần cuối:</span> 27/12/2026 &nbsp;•&nbsp;
+      <span id="dev-label">Nhà phát triển:</span> Trường Huy
+    </div>
+
+    <div class="lang-switch" role="tablist" aria-label="Language switcher">
+      <button id="btn-vi" class="active" onclick="setLang('vi')">Tiếng Việt</button>
+      <button id="btn-en" onclick="setLang('en')">English</button>
+    </div>
+
+    <!-- ==================== TIẾNG VIỆT ==================== -->
+    <section id="content-vi">
+      <div class="summary-box">
+        <strong>Tóm tắt nhanh:</strong> Lưu - Lọc thông báo hoạt động hoàn toàn cục bộ trên thiết bị của bạn (<em>on-device</em>).
+        Nội dung thông báo của bạn <strong>không bao giờ</strong> được gửi lên máy chủ của nhà phát triển, không bị bán và không bị chia sẻ cho bên thứ ba.
+      </div>
+
+      <h2>1. Phạm vi áp dụng</h2>
+      <p>
+        Chính sách quyền riêng tư này mô tả cách ứng dụng Android <strong>Lưu - Lọc thông báo</strong> (sau đây gọi là “Ứng dụng”)
+        do <strong>Trường Huy</strong> phát triển truy cập, xử lý, lưu trữ và bảo vệ thông tin khi bạn cài đặt và sử dụng Ứng dụng.
+      </p>
+
+      <h2>2. Dữ liệu được truy cập và mục đích sử dụng</h2>
+      <ul>
+        <li>
+          <strong>Nội dung thông báo (qua quyền <code>NotificationListenerService</code>):</strong>
+          Khi bạn chủ động cấp quyền truy cập thông báo, Ứng dụng đọc tên gói ứng dụng (<code>packageName</code>), tiêu đề, nội dung văn bản và thời điểm hiển thị
+          của các thông báo đến. Dữ liệu này <em>chỉ</em> được dùng để hiển thị lịch sử thông báo, phân loại thông báo rác/không phải rác theo quy tắc trên máy và giúp bạn quản lý thông báo.
+        </li>
+        <li>
+          <strong>Cấu hình &amp; quy tắc lọc cá nhân:</strong>
+          Danh sách ứng dụng bạn chọn bật/tắt lọc, các mẫu từ khóa/quy tắc “Đây là rác” hoặc “Không phải rác” và tùy chọn tự động dọn dẹp dữ liệu cũ.
+        </li>
+      </ul>
+
+      <h2>3. Xử lý và lưu trữ cục bộ (On-Device)</h2>
+      <p>
+        Toàn bộ dữ liệu thông báo và quy tắc lọc đều được lưu trữ trực tiếp trong cơ sở dữ liệu nội bộ (Room / SQLite) trên bộ nhớ riêng của Ứng dụng.
+        Mọi thuật toán so sánh và phân loại thông báo được thực thi hoàn toàn ngoại tuyến trên thiết bị của bạn.
+      </p>
+
+      <h2>4. Chia sẻ dữ liệu &amp; dịch vụ bên thứ ba</h2>
+      <p>
+        Chúng tôi <strong>không bán, cho thuê hoặc chuyển giao</strong> nội dung thông báo của bạn cho bất kỳ cá nhân hay tổ chức nào.
+      </p>
+      <p>
+        Trường hợp một phiên bản của Ứng dụng có tích hợp dịch vụ hiển thị quảng cáo (như Google AdMob) để duy trì phát triển miễn phí,
+        bộ công cụ SDK của nhà cung cấp đó có thể tự động thu thập định danh thiết bị hoặc dữ liệu chẩn đoán quảng cáo cơ bản theo
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Chính sách quyền riêng tư của Google</a>.
+        SDK quảng cáo <strong>không có quyền truy cập</strong> vào nội dung thông báo đã lưu của bạn.
+      </p>
+
+      <h2>5. Quyền kiểm soát và xóa dữ liệu của người dùng</h2>
+      <ul>
+        <li>Bạn có thể xóa từng thông báo, xóa toàn bộ lịch sử hoặc đặt lại danh sách mẫu lọc rác bất cứ lúc nào trong mục <strong>Cài đặt</strong> của Ứng dụng.</li>
+        <li>Bạn có thể bật tính năng tự động dọn dẹp thông báo cũ (ví dụ sau 7, 14 hoặc 30 ngày).</li>
+        <li>Bạn có thể thu hồi quyền truy cập thông báo bất cứ lúc nào tại <em>Cài đặt hệ thống &gt; Quyền truy cập thông báo</em>.</li>
+        <li>Việc gỡ cài đặt Ứng dụng sẽ xóa toàn bộ cơ sở dữ liệu cục bộ do Ứng dụng lưu trữ.</li>
+      </ul>
+
+      <h2>6. Quyền riêng tư của trẻ em</h2>
+      <p>
+        Ứng dụng không hướng tới đối tượng trẻ em dưới 13 tuổi và không cố ý thu thập thông tin cá nhân từ trẻ em.
+      </p>
+
+      <h2>7. Thay đổi đối với chính sách này</h2>
+      <p>
+        Chúng tôi có thể cập nhật Chính sách quyền riêng tư này khi Ứng dụng bổ sung tính năng mới hoặc theo yêu cầu pháp lý.
+        Mọi thay đổi sẽ được đăng trực tiếp tại trang này cùng ngày cập nhật mới nhất.
+      </p>
+
+      <h2>8. Thông tin liên hệ</h2>
+      <p>
+        Nếu bạn có bất kỳ câu hỏi hoặc yêu cầu nào liên quan đến quyền riêng tư, vui lòng liên hệ:
+        <br />Email: <a href="mailto:tranvtruonghuy@gmail.com">tranvtruonghuy@gmail.com</a>
+      </p>
+    </section>
+
+    <!-- ==================== ENGLISH ==================== -->
+    <section id="content-en" class="hidden">
+      <div class="summary-box">
+        <strong>In short:</strong> Lưu - Lọc thông báo operates locally on your device.
+        Your notification content is <strong>never</strong> uploaded to developer servers, sold, or shared with third parties.
+      </div>
+
+      <h2>1. Scope</h2>
+      <p>
+        This Privacy Policy explains how the Android application <strong>Lưu - Lọc thông báo</strong> (“the App”), developed by
+        <strong>Trường Huy</strong>, accesses, processes, stores, and protects information when you use the App.
+      </p>
+
+      <h2>2. Data Accessed and Purpose</h2>
+      <ul>
+        <li>
+          <strong>Notification Data (via <code>NotificationListenerService</code>):</strong>
+          Only after you explicitly grant notification access, the App reads the source app package name, title, message text, and timestamp
+          of incoming notifications strictly to display notification history and classify spam/non-spam notifications according to your local rules.
+        </li>
+        <li>
+          <strong>Local Preferences &amp; Filter Rules:</strong>
+          Per-app filtering toggles, user-defined “Spam” and “Not Spam” rules, and auto-cleanup settings.
+        </li>
+      </ul>
+
+      <h2>3. On-Device Processing and Storage</h2>
+      <p>
+        All notification records and filtering rules are stored exclusively in the App’s private local database (Room / SQLite) on your device.
+        All text normalization and similarity matching run offline on-device.
+      </p>
+
+      <h2>4. Data Sharing &amp; Third-Party Services</h2>
+      <p>
+        We do <strong>not sell, rent, or transfer</strong> your notification contents to any third party.
+      </p>
+      <p>
+        Where an app release integrates advertising services (such as Google AdMob) to support free distribution, the third-party SDK may collect
+        standard advertising identifiers or diagnostic signals in accordance with
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google’s Privacy Policy</a>.
+        Advertising SDKs <strong>never have access</strong> to your stored notification contents.
+      </p>
+
+      <h2>5. User Control and Data Deletion</h2>
+      <ul>
+        <li>You may delete individual notifications, clear all history, or reset filter rules at any time from the App’s <strong>Settings</strong> screen.</li>
+        <li>You may configure automatic cleanup of older notifications (e.g., after 7, 14, or 30 days).</li>
+        <li>You may revoke notification access at any time in Android <em>System Settings &gt; Notification Access</em>.</li>
+        <li>Uninstalling the App permanently removes all locally stored App data.</li>
+      </ul>
+
+      <h2>6. Children’s Privacy</h2>
+      <p>
+        The App is not directed to children under 13 and does not knowingly collect personal information from children.
+      </p>
+
+      <h2>7. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy periodically as the App evolves or to remain compliant with platform requirements.
+        Updates will be posted on this page with a revised “Last updated” date.
+      </p>
+
+      <h2>8. Contact Us</h2>
+      <p>
+        For privacy inquiries or support requests, please contact:
+        <br />Email: <a href="mailto:tranvtruonghuy@gmail.com">tranvtruonghuy@gmail.com</a>
+      </p>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 Trường Huy</span>
+      <span>Lưu - Lọc thông báo — Android</span>
+    </footer>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      const isVi = lang === 'vi';
+      document.getElementById('content-vi').classList.toggle('hidden', !isVi);
+      document.getElementById('content-en').classList.toggle('hidden', isVi);
+      document.getElementById('btn-vi').classList.toggle('active', isVi);
+      document.getElementById('btn-en').classList.toggle('active', !isVi);
+      document.getElementById('page-title').textContent = isVi ? 'Chính sách quyền riêng tư' : 'Privacy Policy';
+      document.getElementById('effective-label').textContent = isVi ? 'Cập nhật lần cuối:' : 'Last updated:';
+      document.getElementById('dev-label').textContent = isVi ? 'Nhà phát triển:' : 'Developer:';
+      document.documentElement.lang = lang;
+    }
+  </script>
+</body>
+</html>
